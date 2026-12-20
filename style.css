@@ -147,3 +147,121 @@ a:focus-visible {
         margin: 10px auto;
     }
 }
+/* Pokémon buttons */
+
+button {
+    background-color: #ffcb05;
+    color: black;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e6b800;
+}
+
+/* Pokémon result */
+
+#pokemon-result {
+    margin-top: 30px;
+}
+
+#pokemon-result img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+#pokemon-result h2 {
+    text-transform: capitalize;
+}
+/* Mobile layout fix */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    width: 100%;
+}
+
+header {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 40px 20px;
+    }
+}
+/* Mobile navigation fix */
+
+@media (max-width: 600px) {
+
+    header {
+        width: 100%;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 10px;
+    }
+
+    nav h2 {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .pikachu {
+        width: 60px;
+        height: auto;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0;
+        margin: 10px 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 40px 20px;
+    }
+
+    .intro {
+        margin: 0;
+    }
+
+    .gifs img {
+        max-width: 100%;
+        height: auto;
+    }
+}
