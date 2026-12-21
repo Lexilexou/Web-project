@@ -169,6 +169,35 @@ header {
     width: 100%;
 }
 
+.row{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#spheal, #gengar{
+    position: absolute;
+}
+
+#gengar{
+    height: 130px;
+    width: auto;
+    right: 20px;
+}
+
+#spheal{
+    height: 120px;
+    width: auto;
+    left: 20px;
+}
+
+@media (max-width: 800px) {
+    #gengar, #spheal{
+        display: none;
+    }
+}
+
 @media (max-width: 600px) {
 
     nav {

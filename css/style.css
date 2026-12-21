@@ -136,6 +136,32 @@ a:focus-visible {
     margin-right: 15%;
 }
 
+.row{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#bulbasaur, #ditto{
+    position: absolute;
+}
+
+#ditto{
+    height: 130px;
+    width: auto;
+    right: 20px;
+}
+
+#bulbasaur{
+    left: 20px;
+}
+
+@media (max-width: 800px) {
+    #bulbasaur, #ditto{
+        display: none;
+    }
+}
 
 /* phone version */
 
