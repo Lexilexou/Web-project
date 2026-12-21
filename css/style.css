@@ -1,0 +1,254 @@
+/* adding the pokemon font to the website */
+
+@font-face {
+  font-family: pokefont;
+  src: url(PocketMonk-15ze.ttf);
+}
+
+/* whole page */
+
+body {
+    margin: 0;
+    background-color: #3b4cca;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* yellow guide part */
+
+header {
+    background-color: #ffcb05;
+    padding: 20px;
+    color: black;
+    font-family: pokefont;
+    font-size: 120%;
+}
+
+/* guide part */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* guide list */
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+/* guide list link */
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* a:focus is useful for people using keyboard controls (accessibility) */
+
+nav a:hover, a:focus{
+    display: inline-block;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0); /* initially the underline is hidden, it will show with scale(1) */
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #000000;
+    transition: transform 0.25s ease-out;
+}
+
+nav a:hover::after {    
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* main page part */
+
+main {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* main page title */
+
+h1{
+    font-size: 50px;
+    font-family: pokefont;
+    margin-bottom: 5%;
+}
+
+/* introduction text */
+
+main p {
+    font-size: 20px;
+}
+
+/* button area */
+
+.buttons {
+    margin-top: 30px;
+    font-family: pokefont
+}
+
+/* button design */
+
+.btn {
+    display: inline-block;
+    background-color: #ffcb05;
+    color: black;
+    padding: 15px 25px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* when your mouse move to button */
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+/* avoid thing go too wide*/
+
+* {
+    box-sizing: border-box;
+}
+
+.intro{
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+
+/* phone version */
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        padding: 60px 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .btn {
+        display: block;
+        max-width: 250px;
+        margin: 10px auto;
+    }
+}
+
+/* Mobile layout fix */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    width: 100%;
+}
+
+header {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 40px 20px;
+    }
+}
+/* Mobile navigation fix */
+
+@media (max-width: 600px) {
+
+    header {
+        width: 100%;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 10px;
+    }
+
+    nav h2 {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .pikachu {
+        width: 60px;
+        height: auto;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0;
+        margin: 10px 0;
+    }
+
+    main {
+        width: 100%;
+        padding: 40px 20px;
+    }
+
+    .intro {
+        margin: 0;
+    }
+
+    .gifs img {
+        max-width: 100%;
+        height: auto;
+    }
+}
