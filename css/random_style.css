@@ -14,6 +14,19 @@ body {
     font-family: Arial, sans-serif;
 }
 
+/* boxes around pokemon result */
+
+#pokemon-result {
+     background-color: #29358f;
+     font-weight: bold;
+     border-radius: 20px;
+     width: 50%;
+     height: auto;
+     gap: 20px;
+     width: 600px;
+     margin: 0 auto;
+}
+
 /* yellow guide part */
 
 header {
@@ -99,6 +112,8 @@ main p {
 * {
     box-sizing: border-box;
 }
+
+id po
 
 /* phone version */
 

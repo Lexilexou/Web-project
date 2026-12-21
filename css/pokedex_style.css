@@ -73,6 +73,20 @@ nav a:hover::after {
   transform-origin: bottom left;
 }
 
+/* boxes around pokemon result */
+
+#pokemon-result {
+     background-color: #29358f;
+     font-weight: bold;
+     border-radius: 20px;
+     width: 50%;
+     height: auto;
+     gap: 20px;
+     width: 600px;
+     margin: 0 auto;
+}
+
+
 /* main page part */
 
 main {
