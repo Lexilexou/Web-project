@@ -47,8 +47,25 @@ const species = await speciesResponse.json();
         type.textContent = "Type: " +
             pokemon.types.map(t => t.type.name).join(", ");
 
+	const hp = document.createElement("p");
+        hp.textContent = "Base HPs: " + pokemon.stats.find(s => s.stat.name === "hp").base_stat;
+
+        const at = document.createElement("p");
+        at.textContent = "Base Attack: " + pokemon.stats.find(s => s.stat.name === "attack").base_stat;
+
+        const sat = document.createElement("p");
+        sat.textContent = "Base Special Attack: " + pokemon.stats.find(s => s.stat.name === "special-attack").base_stat;
+
+        const df = document.createElement("p");
+        df.textContent = "Base Defense: " + pokemon.stats.find(s => s.stat.name === "defense").base_stat;
+
+        const sdf = document.createElement("p");
+        sdf.textContent = "Base Special Defense: " + pokemon.stats.find(s => s.stat.name === "special-defense").base_stat;
+
 
         const category = document.createElement("p");
+
+
 
 const englishGenus = species.genera.find(
     item => item.language.name === "en"
@@ -57,7 +74,7 @@ const englishGenus = species.genera.find(
 category.textContent = "Category: " +
     (englishGenus ? englishGenus.genus : "Unknown");
 
-result.append(title, image, type, category);
+result.append(title, image, type, hp, at, sat, df, sdf, category);
 
     } catch (error) {
         result.textContent = "Pokémon not found. Try again!";
