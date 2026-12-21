@@ -49,10 +49,28 @@ nav a {
     font-weight: bold;
 }
 
-/* when you move your mouse */
+/* a:focus is useful for people using keyboard controls (accessibility) */
 
-nav a:hover {
-    text-decoration: underline;
+nav a:hover, a:focus{
+    display: inline-block;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0); /* initially the underline is hidden, it will show with scale(1) */
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #000000;
+    transition: transform 0.25s ease-out;
+}
+
+nav a:hover::after {    
+  transform: scaleX(1);
+  transform-origin: bottom left;
 }
 
 /* main page part */
@@ -147,38 +165,7 @@ a:focus-visible {
         margin: 10px auto;
     }
 }
-/* Pokémon buttons */
 
-button {
-    background-color: #ffcb05;
-    color: black;
-    border: none;
-    padding: 15px 25px;
-    border-radius: 10px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #e6b800;
-}
-
-/* Pokémon result */
-
-#pokemon-result {
-    margin-top: 30px;
-}
-
-#pokemon-result img {
-    width: 150px;
-    height: 150px;
-    object-fit: contain;
-}
-
-#pokemon-result h2 {
-    text-transform: capitalize;
-}
 /* Mobile layout fix */
 
 * {
